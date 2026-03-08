@@ -35,7 +35,7 @@ The project uses **MediaPipe**'s hand landmark model, which tracks **21 key poin
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/hand-recognition.git
+git clone https://github.com/laurars13/hand-recognition.git
 cd hand-recognition
 ```
 
